@@ -1,0 +1,9 @@
+talleraop\Singleton\Chef.class
+com\mycompany\tallergrupo5aop\TallerGrupo5AOP.class
+talleraop\Adapter\AdaptadorCajaRegistradora.class
+talleraop\Adapter\PagoAspect.class
+talleraop\Adapter\CajaRegistradora.class
+talleraop\Singleton\AyudanteDeCocina.class
+talleraop\Adapter\PagosInternacionales.class
+talleraop\Adapter\Tienda.class
+talleraop\Singleton\Restaurante.class
