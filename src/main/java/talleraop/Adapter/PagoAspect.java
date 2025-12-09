@@ -16,7 +16,7 @@ import org.aspectj.lang.annotation.Pointcut;
 @Aspect
 public class PagoAspect {
 
-    @Pointcut("execution(* Talleraop.Adapter.AdaptadorCajaRegistradora.pagoEn*(..))")
+    @Pointcut("execution(* talleraop.Adapter.AdaptadorCajaRegistradora.pagoEn*(..))")
     public void pagosInternacionales() {}
 
     @Before("pagosInternacionales()")
@@ -26,6 +26,6 @@ public class PagoAspect {
 
     @After("pagosInternacionales()")
     public void despuesDelPago(JoinPoint jp) {
-        System.out.println("Después de procesar pago: " + jp.getSignature().getName());
+        System.out.println("Despues de procesar pago: " + jp.getSignature().getName());
     }
 }

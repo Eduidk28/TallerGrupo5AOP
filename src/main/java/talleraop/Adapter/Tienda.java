@@ -22,7 +22,7 @@ public class Tienda {
     }
 
     public void realizarVentaEnEUR(double monto) {
-        System.out.println("Realizando venta en la tienda por € " + monto + ".");
+        System.out.println("Realizando venta en la tienda por EUR " + monto + ".");
         pagosAdapter.pagoEnEUR(monto);
     }
 

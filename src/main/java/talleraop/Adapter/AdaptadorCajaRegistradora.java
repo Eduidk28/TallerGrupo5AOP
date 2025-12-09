@@ -26,7 +26,7 @@ public class AdaptadorCajaRegistradora implements PagosInternacionales {
     @Override
     public void pagoEnEUR(double amount) {
         double montoEnUSD = amount * 1.07; 
-        System.out.println("Convirtiendo €" + amount + " a $" + montoEnUSD + " USD.");
+        System.out.println("Convirtiendo EUR" + amount + " a $" + montoEnUSD + " USD.");
         cajaRegistradora.procesarPago(montoEnUSD);
     }
 
