@@ -11,8 +11,8 @@ package talleraop.Singleton;
 public class Restaurante {
 
     public static void main(String[] args) {
-        Chef chef = Chef.getInstance();
-        Chef chef2 = Chef.getInstance();
+        Chef chef = new Chef();
+        Chef chef2 = new Chef();
         chef.cocinar();
 
         AyudanteDeCocina ayudante = new AyudanteDeCocina("Pepe");

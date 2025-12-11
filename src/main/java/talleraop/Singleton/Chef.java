@@ -7,25 +7,15 @@ package talleraop.Singleton;
 /**
  *
  * @author Steven Noriega
+ * @author Josue Sanchez
  */
 public class Chef {
-    private static Chef Chefprincipal;
     private String nombre;
     private int experiencia;
     
-    private Chef(){
-        nombre = "Gordon Ramsey";
-        experiencia = 25;
-
+    public Chef(){
+        System.out.println("Chef creado");
     }
-
-    public static Chef getInstance() {
-        if ( Chefprincipal == null) {
-            Chefprincipal = new Chef();
-        }
-        return Chefprincipal;
-    }
-
     
     public String getNombre() {
         return nombre;
